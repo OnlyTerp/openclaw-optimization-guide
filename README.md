@@ -2176,7 +2176,7 @@ The Gateway Dreams tab shows:
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=OnlyTerp/openclaw-optimization-guide&type=Date)](https://www.star-history.com/#OnlyTerp/openclaw-optimization-guide&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=OnlyTerp/openclaw-optimization-guide&type=Date)](https://star-history.dera.page/#OnlyTerp/openclaw-optimization-guide&Date)
 
 If this guide saved you time, a ⭐ helps other OpenClaw operators find it.
 
